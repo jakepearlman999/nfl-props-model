@@ -29,7 +29,24 @@ Tuned on 2022–24; judged walk-forward on 2025 and 2026 through week 12 (games 
 | Rush attempts | 1,328 | 4.39 | 4.44 | 58.4% | 55.1% | +0.007 (−0.003 to +0.017) |
 | Rush yards | 1,328 | 26.2 | 27.0 | 58.1% | 58.8% | +0.005 (−0.003 to +0.012) |
 
-Quarterback volume is where the model clearly adds information. For receivers and running backs the signal is small.
+Quarterback volume is where the model clearly adds information over a naive line. For receivers and running backs the signal is small.
+
+## Against real sportsbook lines (2026 weeks 1-11)
+
+Closing lines from DraftKings, FanDuel and Pinnacle (OddsPapi history), main line per player-prop, margin removed. 7,319 player-props after removing implausible lines (minimum line per market; within 35% of the cross-book median). Error bars are bootstrapped by game.
+
+| Market | Props | Model log loss minus market (negative = model better) | 95% CI |
+|---|---|---|---|
+| Pass attempts | 320 | +0.002 | −0.010 to +0.014 |
+| Pass yards | 613 | +0.005 | −0.007 to +0.017 |
+| Receiving yards | 2,537 | +0.003 | −0.008 to +0.013 |
+| Receptions | 2,571 | +0.009 | −0.003 to +0.022 |
+| Rush yards | 838 | +0.017 | −0.002 to +0.036 |
+| Rush attempts | 440 | +0.032 | +0.014 to +0.051 |
+
+**Verdict: the model does not beat closing lines.** Combining the model with the market (fit weeks 1-6, tested weeks 7-11), the model's weight is 0.04 (95% CI −0.38 to +0.43) and the combination beats the market by only 0.0005 in log loss. Betting model edges at the best closing price of the three books: about breakeven (−0.1% to +3%, CIs include zero).
+
+**Open question, being tested forward:** at *opening* prices, receiving + passing props with a 6%+ model edge returned +6.6% (95% CI +0.8% to +12.4%). Several strategies were tried, so this could be luck. Pre-registered forward test from Week 13 on: receiving and passing props only, model edge ≥ 6% at the best price in the Tuesday snapshot, one bet per player-prop, graded at season's end. Rushing props are shown but excluded from the test (clearly worse than the market).
 
 Tried and dropped: redistributing an injured receiver's or running back's share to teammates (made projections worse; the heavy recency weighting already adapts within a game or two).
 
@@ -37,7 +54,7 @@ Tried and dropped: redistributing an injured receiver's or running back's share 
 
 - `model/run_projections.py`: the production script (`--replay 2026 11` re-projects a past week for checking)
 - `model/params.json`: fitted parameters
-- `research/`: the backtest code and results (`download.sh` fetches the data; then `prep_nfl.py`, `final_nfl.py`)
+- `research/`: the backtest code and results (`download.sh` fetches the data; then `prep_nfl.py`, `final_nfl.py`; `market_test.py` needs the private line history)
 - `data/projections.json`: today's projections (`means` already include the distribution scale)
 
 Data: nflverse (CC-BY 4.0), ESPN game lines.

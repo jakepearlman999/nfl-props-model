@@ -1,0 +1,6 @@
+research/raw/
+research/pg.parquet
+research/market_test_rows*.csv.gz
+research/market_test_summary.csv
+.cache/
+__pycache__/
