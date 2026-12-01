@@ -30,13 +30,41 @@ MU_COL = dict(receptions='receptions_mu', rec_yds='rec_yds_mu', rush_att='carrie
 CACHE = os.environ.get('NFL_CACHE', os.path.join(ROOT, '.cache'))
 
 
-def get(url, name):
+def _valid(path):
+    """True if the file looks complete: parquet has PAR1 at both ends; csv is non-empty and not an HTML error page."""
+    try:
+        size = os.path.getsize(path)
+        with open(path, 'rb') as fh:
+            head = fh.read(4)
+            if path.endswith('.parquet'):
+                fh.seek(max(size - 4, 0)); return size > 8 and head == b'PAR1' and fh.read(4) == b'PAR1'
+            return size > 100 and not head.lstrip().startswith(b'<')
+    except OSError:
+        return False
+
+
+def get(url, name, tries=4):
+    """Download to the cache with validation and retries. If every try fails, fall back to the last good cached copy."""
+    import time
     os.makedirs(CACHE, exist_ok=True)
     p = os.path.join(CACHE, name)
-    if not os.path.exists(p) or os.environ.get('NFL_REFRESH', '1') == '1' and not os.environ.get('NFL_OFFLINE'):
-        r = requests.get(url, timeout=120); r.raise_for_status()
-        open(p, 'wb').write(r.content)
-    return p
+    if os.environ.get('NFL_OFFLINE') or os.environ.get('NFL_REFRESH') == '0':
+        if _valid(p): return p
+    tmp = p + '.part'
+    for i in range(tries):
+        try:
+            r = requests.get(url, timeout=180)
+            if r.ok:
+                open(tmp, 'wb').write(r.content)
+                if _valid(tmp):
+                    os.replace(tmp, p); return p
+            print(f'download {name}: try {i + 1} got HTTP {r.status_code}, {len(r.content)} bytes', file=sys.stderr)
+        except requests.RequestException as e:
+            print(f'download {name}: try {i + 1} failed: {e}', file=sys.stderr)
+        time.sleep(5 * (i + 1))
+    if _valid(p):
+        print(f'download {name}: using last good cached copy', file=sys.stderr); return p
+    raise RuntimeError(f'could not download {name} and no cached copy')
 
 
 def load(season):
