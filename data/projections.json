@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:47:03Z",
+ "generated_at": "2026-12-20T16:52:53Z",
  "season": 2026,
  "data_through": "2026-12-19",
  "model": {
@@ -157,7 +157,7 @@
    "home": "GB",
    "away": "MIA",
    "home_spread": 13.5,
-   "total": 44.5
+   "total": 45.5
   },
   {
    "game_id": "2026_15_NO_TB",
@@ -1499,13 +1499,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "jordan love",
-   "team_pass_att": 34.46,
-   "team_carries": 28.84,
+   "team_pass_att": 34.63,
+   "team_carries": 28.78,
    "targets": 0.0,
    "qb_multiplier": 1.0,
    "means": {
-    "pass_att": 32.167,
-    "pass_yds": 259.824
+    "pass_att": 32.329,
+    "pass_yds": 261.126
    },
    "flags": []
   },
@@ -1521,13 +1521,13 @@
    "gametime": "13:00",
    "status": NaN,
    "name_key": "josh jacobs",
-   "team_pass_att": 34.46,
-   "team_carries": 28.84,
-   "targets": 3.47,
+   "team_pass_att": 34.63,
+   "team_carries": 28.78,
+   "targets": 3.48,
    "qb_multiplier": 1.0,
    "means": {
-    "rush_att": 15.036,
-    "rush_yds": 56.461
+    "rush_att": 15.007,
+    "rush_yds": 56.351
    },
    "flags": []
   },
@@ -1543,13 +1543,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "kaleb johnson",
-   "team_pass_att": 34.46,
-   "team_carries": 28.84,
+   "team_pass_att": 34.63,
+   "team_carries": 28.78,
    "targets": 1.08,
    "qb_multiplier": 1.0,
    "means": {
-    "rush_att": 7.742,
-    "rush_yds": 30.493
+    "rush_att": 7.727,
+    "rush_yds": 30.434
    },
    "flags": []
   },
@@ -1565,13 +1565,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "marshawn lloyd",
-   "team_pass_att": 34.46,
-   "team_carries": 28.84,
-   "targets": 2.2,
+   "team_pass_att": 34.63,
+   "team_carries": 28.78,
+   "targets": 2.22,
    "qb_multiplier": 1.0,
    "means": {
-    "rush_att": 7.916,
-    "rush_yds": 31.019
+    "rush_att": 7.901,
+    "rush_yds": 30.959
    },
    "flags": []
   },
@@ -1587,13 +1587,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "tucker kraft",
-   "team_pass_att": 34.46,
-   "team_carries": 28.84,
-   "targets": 4.27,
+   "team_pass_att": 34.63,
+   "team_carries": 28.78,
+   "targets": 4.29,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 2.977,
-    "rec_yds": 30.781
+    "receptions": 2.992,
+    "rec_yds": 30.935
    },
    "flags": []
   },
@@ -1609,13 +1609,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "christian watson",
-   "team_pass_att": 34.46,
-   "team_carries": 28.84,
-   "targets": 7.56,
+   "team_pass_att": 34.63,
+   "team_carries": 28.78,
+   "targets": 7.6,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 4.726,
-    "rec_yds": 67.779
+    "receptions": 4.749,
+    "rec_yds": 68.119
    },
    "flags": []
   },
@@ -1631,13 +1631,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "matthew golden",
-   "team_pass_att": 34.46,
-   "team_carries": 28.84,
-   "targets": 7.91,
+   "team_pass_att": 34.63,
+   "team_carries": 28.78,
+   "targets": 7.95,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 4.756,
-    "rec_yds": 76.978
+    "receptions": 4.78,
+    "rec_yds": 77.364
    },
    "flags": []
   },
@@ -1653,13 +1653,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "savion williams",
-   "team_pass_att": 34.46,
-   "team_carries": 28.84,
-   "targets": 3.73,
+   "team_pass_att": 34.63,
+   "team_carries": 28.78,
+   "targets": 3.75,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 2.359,
-    "rec_yds": 28.162
+    "receptions": 2.371,
+    "rec_yds": 28.303
    },
    "flags": []
   },
@@ -2427,13 +2427,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "kyle mccord",
-   "team_pass_att": 30.88,
-   "team_carries": 25.46,
+   "team_pass_att": 31.06,
+   "team_carries": 25.41,
    "targets": 0.0,
    "qb_multiplier": 1.0,
    "means": {
-    "pass_att": 28.893,
-    "pass_yds": 190.94
+    "pass_att": 29.054,
+    "pass_yds": 192.008
    },
    "flags": []
   },
@@ -2449,13 +2449,13 @@
    "gametime": "13:00",
    "status": "Questionable",
    "name_key": "ollie gordon",
-   "team_pass_att": 30.88,
-   "team_carries": 25.46,
-   "targets": 3.28,
+   "team_pass_att": 31.06,
+   "team_carries": 25.41,
+   "targets": 3.29,
    "qb_multiplier": 1.0,
    "means": {
-    "rush_att": 13.651,
-    "rush_yds": 58.679
+    "rush_att": 13.621,
+    "rush_yds": 58.55
    },
    "flags": []
   },
@@ -2471,13 +2471,13 @@
    "gametime": "13:00",
    "status": NaN,
    "name_key": "greg dulcich",
-   "team_pass_att": 30.88,
-   "team_carries": 25.46,
-   "targets": 4.16,
+   "team_pass_att": 31.06,
+   "team_carries": 25.41,
+   "targets": 4.18,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 2.838,
-    "rec_yds": 27.331
+    "receptions": 2.853,
+    "rec_yds": 27.484
    },
    "flags": []
   },
@@ -2493,13 +2493,13 @@
    "gametime": "13:00",
    "status": NaN,
    "name_key": "caleb douglas",
-   "team_pass_att": 30.88,
-   "team_carries": 25.46,
-   "targets": 5.74,
+   "team_pass_att": 31.06,
+   "team_carries": 25.41,
+   "targets": 5.77,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 3.17,
-    "rec_yds": 43.823
+    "receptions": 3.187,
+    "rec_yds": 44.068
    },
    "flags": []
   },
@@ -2515,13 +2515,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "chris bell",
-   "team_pass_att": 30.88,
-   "team_carries": 25.46,
-   "targets": 4.53,
+   "team_pass_att": 31.06,
+   "team_carries": 25.41,
+   "targets": 4.55,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 2.359,
-    "rec_yds": 29.225
+    "receptions": 2.373,
+    "rec_yds": 29.388
    },
    "flags": []
   },
@@ -2537,13 +2537,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "malik washington",
-   "team_pass_att": 30.88,
-   "team_carries": 25.46,
-   "targets": 4.26,
+   "team_pass_att": 31.06,
+   "team_carries": 25.41,
+   "targets": 4.28,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 2.83,
-    "rec_yds": 31.931
+    "receptions": 2.846,
+    "rec_yds": 32.109
    },
    "flags": []
   },
