@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:21:04Z",
+ "generated_at": "2026-12-24T22:28:18Z",
  "season": 2026,
  "data_through": "2026-12-21",
  "model": {
@@ -111,8 +111,8 @@
    "gametime": "13:00",
    "home": "CHI",
    "away": "GB",
-   "home_spread": 3.5,
-   "total": 48.5
+   "home_spread": 3.0,
+   "total": 47.5
   },
   {
    "game_id": "2026_16_BUF_DEN",
@@ -652,13 +652,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "caleb williams",
-   "team_pass_att": 32.97,
-   "team_carries": 29.01,
-   "targets": 0.21,
+   "team_pass_att": 32.76,
+   "team_carries": 28.98,
+   "targets": 0.2,
    "qb_multiplier": 1.0,
    "means": {
-    "pass_att": 30.818,
-    "pass_yds": 251.831
+    "pass_att": 30.622,
+    "pass_yds": 250.23
    },
    "flags": []
   },
@@ -674,13 +674,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "dandre swift",
-   "team_pass_att": 32.97,
-   "team_carries": 29.01,
-   "targets": 3.29,
+   "team_pass_att": 32.76,
+   "team_carries": 28.98,
+   "targets": 3.27,
    "qb_multiplier": 1.0,
    "means": {
-    "rush_att": 12.606,
-    "rush_yds": 48.573
+    "rush_att": 12.595,
+    "rush_yds": 48.528
    },
    "flags": []
   },
@@ -696,13 +696,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "kyle monangai",
-   "team_pass_att": 32.97,
-   "team_carries": 29.01,
-   "targets": 1.82,
+   "team_pass_att": 32.76,
+   "team_carries": 28.98,
+   "targets": 1.8,
    "qb_multiplier": 1.0,
    "means": {
-    "rush_att": 12.217,
-    "rush_yds": 51.168
+    "rush_att": 12.206,
+    "rush_yds": 51.12
    },
    "flags": []
   },
@@ -718,13 +718,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "kalif raymond",
-   "team_pass_att": 32.97,
-   "team_carries": 29.01,
-   "targets": 5.26,
+   "team_pass_att": 32.76,
+   "team_carries": 28.98,
+   "targets": 5.23,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 3.018,
-    "rec_yds": 35.574
+    "receptions": 2.999,
+    "rec_yds": 35.348
    },
    "flags": []
   },
@@ -740,13 +740,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "luther burden",
-   "team_pass_att": 32.97,
-   "team_carries": 29.01,
-   "targets": 6.33,
+   "team_pass_att": 32.76,
+   "team_carries": 28.98,
+   "targets": 6.29,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 4.064,
-    "rec_yds": 54.752
+    "receptions": 4.039,
+    "rec_yds": 54.404
    },
    "flags": []
   },
@@ -762,13 +762,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "rome odunze",
-   "team_pass_att": 32.97,
-   "team_carries": 29.01,
-   "targets": 6.11,
+   "team_pass_att": 32.76,
+   "team_carries": 28.98,
+   "targets": 6.07,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 4.076,
-    "rec_yds": 64.293
+    "receptions": 4.05,
+    "rec_yds": 63.884
    },
    "flags": []
   },
@@ -940,13 +940,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "jordan love",
-   "team_pass_att": 35.18,
-   "team_carries": 24.81,
+   "team_pass_att": 35.05,
+   "team_carries": 24.94,
    "targets": 0.0,
    "qb_multiplier": 1.0,
    "means": {
-    "pass_att": 32.685,
-    "pass_yds": 256.051
+    "pass_att": 32.559,
+    "pass_yds": 255.063
    },
    "flags": []
   },
@@ -962,13 +962,13 @@
    "gametime": "13:00",
    "status": NaN,
    "name_key": "josh jacobs",
-   "team_pass_att": 35.18,
-   "team_carries": 24.81,
-   "targets": 3.27,
+   "team_pass_att": 35.05,
+   "team_carries": 24.94,
+   "targets": 3.25,
    "qb_multiplier": 1.0,
    "means": {
-    "rush_att": 12.882,
-    "rush_yds": 48.858
+    "rush_att": 12.954,
+    "rush_yds": 49.13
    },
    "flags": []
   },
@@ -984,13 +984,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "tucker kraft",
-   "team_pass_att": 35.18,
-   "team_carries": 24.81,
-   "targets": 4.36,
+   "team_pass_att": 35.05,
+   "team_carries": 24.94,
+   "targets": 4.34,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 3.039,
-    "rec_yds": 31.429
+    "receptions": 3.028,
+    "rec_yds": 31.308
    },
    "flags": []
   },
@@ -1006,13 +1006,13 @@
    "gametime": "13:00",
    "status": NaN,
    "name_key": "christian watson",
-   "team_pass_att": 35.18,
-   "team_carries": 24.81,
-   "targets": 8.48,
+   "team_pass_att": 35.05,
+   "team_carries": 24.94,
+   "targets": 8.45,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 5.136,
-    "rec_yds": 68.027
+    "receptions": 5.116,
+    "rec_yds": 67.765
    },
    "flags": []
   },
@@ -1028,13 +1028,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "matthew golden",
-   "team_pass_att": 35.18,
-   "team_carries": 24.81,
-   "targets": 7.46,
+   "team_pass_att": 35.05,
+   "team_carries": 24.94,
+   "targets": 7.43,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 4.638,
-    "rec_yds": 69.271
+    "receptions": 4.62,
+    "rec_yds": 69.004
    },
    "flags": []
   },
@@ -1050,13 +1050,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "savion williams",
-   "team_pass_att": 35.18,
-   "team_carries": 24.81,
-   "targets": 4.49,
+   "team_pass_att": 35.05,
+   "team_carries": 24.94,
+   "targets": 4.47,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 2.974,
-    "rec_yds": 35.919
+    "receptions": 2.962,
+    "rec_yds": 35.78
    },
    "flags": []
   },
