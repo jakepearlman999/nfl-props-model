@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:15:12Z",
+ "generated_at": "2026-12-31T04:55:54Z",
  "season": 2026,
  "data_through": "2026-12-28",
  "model": {
@@ -201,7 +201,7 @@
    "gametime": "16:05",
    "home": "ARI",
    "away": "LV",
-   "home_spread": -5.5,
+   "home_spread": -6.0,
    "total": 46.5
   },
   {
@@ -1052,13 +1052,13 @@
    "gametime": "16:05",
    "status": null,
    "name_key": "carson beck",
-   "team_pass_att": 33.47,
-   "team_carries": 25.8,
+   "team_pass_att": 33.43,
+   "team_carries": 25.72,
    "targets": 0.0,
    "qb_multiplier": 1.0,
    "means": {
-    "pass_att": 27.247,
-    "pass_yds": 176.701
+    "pass_att": 27.217,
+    "pass_yds": 176.506
    },
    "flags": []
   },
@@ -1074,13 +1074,13 @@
    "gametime": "16:05",
    "status": null,
    "name_key": "josh johnson",
-   "team_pass_att": 33.47,
-   "team_carries": 25.8,
+   "team_pass_att": 33.43,
+   "team_carries": 25.72,
    "targets": 0.0,
    "qb_multiplier": 1.0,
    "means": {
-    "pass_att": 20.79,
-    "pass_yds": 135.852
+    "pass_att": 20.767,
+    "pass_yds": 135.703
    },
    "flags": []
   },
@@ -1096,13 +1096,13 @@
    "gametime": "16:05",
    "status": null,
    "name_key": "kedon slovis",
-   "team_pass_att": 33.47,
-   "team_carries": 25.8,
+   "team_pass_att": 33.43,
+   "team_carries": 25.72,
    "targets": 0.0,
    "qb_multiplier": 1.0,
    "means": {
-    "pass_att": 20.008,
-    "pass_yds": 163.149
+    "pass_att": 19.986,
+    "pass_yds": 162.969
    },
    "flags": []
   },
@@ -1118,13 +1118,13 @@
    "gametime": "16:05",
    "status": null,
    "name_key": "jeremiyah love",
-   "team_pass_att": 33.47,
-   "team_carries": 25.8,
+   "team_pass_att": 33.43,
+   "team_carries": 25.72,
    "targets": 2.06,
    "qb_multiplier": 1.0,
    "means": {
-    "rush_att": 11.768,
-    "rush_yds": 47.268
+    "rush_att": 11.731,
+    "rush_yds": 47.116
    },
    "flags": []
   },
@@ -1140,13 +1140,13 @@
    "gametime": "16:05",
    "status": null,
    "name_key": "tyler allgeier",
-   "team_pass_att": 33.47,
-   "team_carries": 25.8,
+   "team_pass_att": 33.43,
+   "team_carries": 25.72,
    "targets": 2.11,
    "qb_multiplier": 1.0,
    "means": {
-    "rush_att": 12.491,
-    "rush_yds": 56.312
+    "rush_att": 12.451,
+    "rush_yds": 56.131
    },
    "flags": []
   },
@@ -1162,13 +1162,13 @@
    "gametime": "16:05",
    "status": null,
    "name_key": "trey mcbride",
-   "team_pass_att": 33.47,
-   "team_carries": 25.8,
-   "targets": 8.16,
+   "team_pass_att": 33.43,
+   "team_carries": 25.72,
+   "targets": 8.15,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 4.869,
-    "rec_yds": 51.246
+    "receptions": 4.864,
+    "rec_yds": 51.189
    },
    "flags": []
   },
@@ -1184,13 +1184,13 @@
    "gametime": "16:05",
    "status": null,
    "name_key": "harrison wallace",
-   "team_pass_att": 33.47,
-   "team_carries": 25.8,
-   "targets": 7.26,
+   "team_pass_att": 33.43,
+   "team_carries": 25.72,
+   "targets": 7.25,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 4.573,
-    "rec_yds": 56.679
+    "receptions": 4.568,
+    "rec_yds": 56.617
    },
    "flags": []
   },
@@ -1206,13 +1206,13 @@
    "gametime": "16:05",
    "status": null,
    "name_key": "reggie virgil",
-   "team_pass_att": 33.47,
-   "team_carries": 25.8,
+   "team_pass_att": 33.43,
+   "team_carries": 25.72,
    "targets": 5.03,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 2.581,
-    "rec_yds": 40.4
+    "receptions": 2.578,
+    "rec_yds": 40.356
    },
    "flags": []
   },
@@ -1228,13 +1228,13 @@
    "gametime": "16:05",
    "status": null,
    "name_key": "simi fehoko",
-   "team_pass_att": 33.47,
-   "team_carries": 25.8,
-   "targets": 3.81,
+   "team_pass_att": 33.43,
+   "team_carries": 25.72,
+   "targets": 3.8,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 2.179,
-    "rec_yds": 24.675
+    "receptions": 2.176,
+    "rec_yds": 24.647
    },
    "flags": []
   },
@@ -2670,13 +2670,13 @@
    "gametime": "16:05",
    "status": null,
    "name_key": "fernando mendoza",
-   "team_pass_att": 32.51,
-   "team_carries": 29.16,
+   "team_pass_att": 32.55,
+   "team_carries": 29.24,
    "targets": 0.0,
    "qb_multiplier": 1.0,
    "means": {
-    "pass_att": 27.861,
-    "pass_yds": 205.375
+    "pass_att": 27.893,
+    "pass_yds": 205.608
    },
    "flags": []
   },
@@ -2692,15 +2692,15 @@
    "gametime": "16:05",
    "status": null,
    "name_key": "ashton jeanty",
-   "team_pass_att": 32.51,
-   "team_carries": 29.16,
+   "team_pass_att": 32.55,
+   "team_carries": 29.24,
    "targets": 5.7,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 4.204,
-    "rec_yds": 42.95,
-    "rush_att": 13.424,
-    "rush_yds": 55.011
+    "receptions": 4.209,
+    "rec_yds": 42.999,
+    "rush_att": 13.462,
+    "rush_yds": 55.167
    },
    "flags": []
   },
@@ -2716,13 +2716,13 @@
    "gametime": "16:05",
    "status": null,
    "name_key": "mike washington",
-   "team_pass_att": 32.51,
-   "team_carries": 29.16,
+   "team_pass_att": 32.55,
+   "team_carries": 29.24,
    "targets": 1.13,
    "qb_multiplier": 1.0,
    "means": {
-    "rush_att": 9.398,
-    "rush_yds": 40.407
+    "rush_att": 9.424,
+    "rush_yds": 40.522
    },
    "flags": []
   },
@@ -2738,13 +2738,13 @@
    "gametime": "16:05",
    "status": null,
    "name_key": "brock bowers",
-   "team_pass_att": 32.51,
-   "team_carries": 29.16,
-   "targets": 7.0,
+   "team_pass_att": 32.55,
+   "team_carries": 29.24,
+   "targets": 7.01,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 5.248,
-    "rec_yds": 62.193
+    "receptions": 5.254,
+    "rec_yds": 62.264
    },
    "flags": []
   },
@@ -2760,13 +2760,13 @@
    "gametime": "16:05",
    "status": null,
    "name_key": "michael mayer",
-   "team_pass_att": 32.51,
-   "team_carries": 29.16,
-   "targets": 4.79,
+   "team_pass_att": 32.55,
+   "team_carries": 29.24,
+   "targets": 4.8,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 3.058,
-    "rec_yds": 32.541
+    "receptions": 3.061,
+    "rec_yds": 32.578
    },
    "flags": []
   },
@@ -2782,13 +2782,13 @@
    "gametime": "16:05",
    "status": null,
    "name_key": "tre tucker",
-   "team_pass_att": 32.51,
-   "team_carries": 29.16,
+   "team_pass_att": 32.55,
+   "team_carries": 29.24,
    "targets": 4.43,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 2.577,
-    "rec_yds": 34.091
+    "receptions": 2.58,
+    "rec_yds": 34.129
    },
    "flags": []
   },
