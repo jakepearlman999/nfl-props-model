@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-01T05:16:58Z",
+ "generated_at": "2027-01-01T14:28:27Z",
  "season": 2026,
- "data_through": "2026-12-28",
+ "data_through": "2026-12-31",
  "model": {
   "receptions": {
    "family": "nb",
@@ -174,7 +174,7 @@
    "gametime": "13:00",
    "home": "TEN",
    "away": "PIT",
-   "home_spread": -3.0,
+   "home_spread": -2.5,
    "total": 38.5
   },
   {
@@ -358,28 +358,6 @@
    "means": {
     "receptions": 2.65,
     "rec_yds": 28.693
-   },
-   "flags": []
-  },
-  {
-   "player_id": "00-0039893",
-   "name": "Brian Thomas Jr.",
-   "position": "WR",
-   "team": "JAX",
-   "opp": "WAS",
-   "home": true,
-   "game_id": "2026_17_WAS_JAX",
-   "gameday": "2027-01-02",
-   "gametime": "16:30",
-   "status": NaN,
-   "name_key": "brian thomas",
-   "team_pass_att": 31.16,
-   "team_carries": 30.33,
-   "targets": 3.74,
-   "qb_multiplier": 1.0,
-   "means": {
-    "receptions": 1.791,
-    "rec_yds": 23.24
    },
    "flags": []
   },
@@ -769,7 +747,7 @@
    "game_id": "2026_17_WAS_JAX",
    "gameday": "2027-01-02",
    "gametime": "16:30",
-   "status": NaN,
+   "status": "Questionable",
    "name_key": "stefon diggs",
    "team_pass_att": 31.3,
    "team_carries": 26.47,
@@ -778,28 +756,6 @@
    "means": {
     "receptions": 3.963,
     "rec_yds": 47.569
-   },
-   "flags": []
-  },
-  {
-   "player_id": "00-0037742",
-   "name": "Treylon Burks",
-   "position": "WR",
-   "team": "WAS",
-   "opp": "JAX",
-   "home": false,
-   "game_id": "2026_17_WAS_JAX",
-   "gameday": "2027-01-02",
-   "gametime": "16:30",
-   "status": NaN,
-   "name_key": "treylon burks",
-   "team_pass_att": 31.3,
-   "team_carries": 26.47,
-   "targets": 3.94,
-   "qb_multiplier": 1.0,
-   "means": {
-    "receptions": 2.414,
-    "rec_yds": 36.167
    },
    "flags": []
   },
@@ -1699,7 +1655,7 @@
    "game_id": "2026_17_IND_CLE",
    "gameday": "2027-01-03",
    "gametime": "13:00",
-   "status": null,
+   "status": NaN,
    "name_key": "denzel boston",
    "team_pass_att": 32.02,
    "team_carries": 29.2,
@@ -2095,7 +2051,7 @@
    "game_id": "2026_17_DET_CHI",
    "gameday": "2027-01-03",
    "gametime": "16:25",
-   "status": null,
+   "status": NaN,
    "name_key": "jahmyr gibbs",
    "team_pass_att": 33.15,
    "team_carries": 26.42,
@@ -3605,13 +3561,13 @@
    "gametime": "13:00",
    "status": NaN,
    "name_key": "mason rudolph",
-   "team_pass_att": 32.67,
-   "team_carries": 27.6,
+   "team_pass_att": 32.63,
+   "team_carries": 27.52,
    "targets": 0.0,
    "qb_multiplier": 1.0,
    "means": {
-    "pass_att": 25.006,
-    "pass_yds": 175.062
+    "pass_att": 24.978,
+    "pass_yds": 174.864
    },
    "flags": []
   },
@@ -3627,13 +3583,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "jaylen warren",
-   "team_pass_att": 32.67,
-   "team_carries": 27.6,
+   "team_pass_att": 32.63,
+   "team_carries": 27.52,
    "targets": 2.85,
    "qb_multiplier": 1.0,
    "means": {
-    "rush_att": 13.338,
-    "rush_yds": 46.194
+    "rush_att": 13.298,
+    "rush_yds": 46.056
    },
    "flags": []
   },
@@ -3649,13 +3605,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "rico dowdle",
-   "team_pass_att": 32.67,
-   "team_carries": 27.6,
-   "targets": 3.16,
+   "team_pass_att": 32.63,
+   "team_carries": 27.52,
+   "targets": 3.15,
    "qb_multiplier": 1.0,
    "means": {
-    "rush_att": 8.503,
-    "rush_yds": 32.781
+    "rush_att": 8.477,
+    "rush_yds": 32.682
    },
    "flags": []
   },
@@ -3671,13 +3627,13 @@
    "gametime": "13:00",
    "status": NaN,
    "name_key": "pat freiermuth",
-   "team_pass_att": 32.67,
-   "team_carries": 27.6,
-   "targets": 4.06,
+   "team_pass_att": 32.63,
+   "team_carries": 27.52,
+   "targets": 4.05,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 3.062,
-    "rec_yds": 30.524
+    "receptions": 3.059,
+    "rec_yds": 30.49
    },
    "flags": []
   },
@@ -3693,13 +3649,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "dk metcalf",
-   "team_pass_att": 32.67,
-   "team_carries": 27.6,
+   "team_pass_att": 32.63,
+   "team_carries": 27.52,
    "targets": 6.96,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 3.832,
-    "rec_yds": 51.015
+    "receptions": 3.827,
+    "rec_yds": 50.957
    },
    "flags": []
   },
@@ -3715,13 +3671,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "germie bernard",
-   "team_pass_att": 32.67,
-   "team_carries": 27.6,
-   "targets": 5.53,
+   "team_pass_att": 32.63,
+   "team_carries": 27.52,
+   "targets": 5.52,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 3.37,
-    "rec_yds": 39.437
+    "receptions": 3.366,
+    "rec_yds": 39.393
    },
    "flags": []
   },
@@ -4201,13 +4157,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "cam ward",
-   "team_pass_att": 32.75,
-   "team_carries": 26.21,
+   "team_pass_att": 32.79,
+   "team_carries": 26.29,
    "targets": 0.0,
    "qb_multiplier": 1.0,
    "means": {
-    "pass_att": 30.739,
-    "pass_yds": 218.197
+    "pass_att": 30.773,
+    "pass_yds": 218.444
    },
    "flags": []
   },
@@ -4221,17 +4177,17 @@
    "game_id": "2026_17_PIT_TEN",
    "gameday": "2027-01-03",
    "gametime": "13:00",
-   "status": null,
+   "status": NaN,
    "name_key": "tony pollard",
-   "team_pass_att": 32.75,
-   "team_carries": 26.21,
-   "targets": 3.85,
+   "team_pass_att": 32.79,
+   "team_carries": 26.29,
+   "targets": 3.86,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 3.014,
-    "rec_yds": 21.188,
-    "rush_att": 18.062,
-    "rush_yds": 72.56
+    "receptions": 3.017,
+    "rec_yds": 21.212,
+    "rush_att": 18.119,
+    "rush_yds": 72.789
    },
    "flags": []
   },
@@ -4247,13 +4203,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "gunnar helm",
-   "team_pass_att": 32.75,
-   "team_carries": 26.21,
+   "team_pass_att": 32.79,
+   "team_carries": 26.29,
    "targets": 4.59,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 2.878,
-    "rec_yds": 29.154
+    "receptions": 2.881,
+    "rec_yds": 29.187
    },
    "flags": []
   },
@@ -4269,13 +4225,13 @@
    "gametime": "13:00",
    "status": NaN,
    "name_key": "calvin ridley",
-   "team_pass_att": 32.75,
-   "team_carries": 26.21,
+   "team_pass_att": 32.79,
+   "team_carries": 26.29,
    "targets": 3.77,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 2.32,
-    "rec_yds": 31.668
+    "receptions": 2.323,
+    "rec_yds": 31.703
    },
    "flags": []
   },
@@ -4291,13 +4247,13 @@
    "gametime": "13:00",
    "status": NaN,
    "name_key": "carnell tate",
-   "team_pass_att": 32.75,
-   "team_carries": 26.21,
-   "targets": 6.67,
+   "team_pass_att": 32.79,
+   "team_carries": 26.29,
+   "targets": 6.68,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 4.324,
-    "rec_yds": 67.521
+    "receptions": 4.329,
+    "rec_yds": 67.597
    },
    "flags": []
   },
@@ -4313,13 +4269,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "elic ayomanor",
-   "team_pass_att": 32.75,
-   "team_carries": 26.21,
-   "targets": 4.79,
+   "team_pass_att": 32.79,
+   "team_carries": 26.29,
+   "targets": 4.8,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 3.156,
-    "rec_yds": 38.699
+    "receptions": 3.16,
+    "rec_yds": 38.742
    },
    "flags": []
   },
@@ -4335,13 +4291,13 @@
    "gametime": "13:00",
    "status": null,
    "name_key": "xavier restrepo",
-   "team_pass_att": 32.75,
-   "team_carries": 26.21,
-   "targets": 5.96,
+   "team_pass_att": 32.79,
+   "team_carries": 26.29,
+   "targets": 5.97,
    "qb_multiplier": 1.0,
    "means": {
-    "receptions": 3.86,
-    "rec_yds": 36.844
+    "receptions": 3.864,
+    "rec_yds": 36.885
    },
    "flags": []
   },
@@ -4377,7 +4333,7 @@
    "game_id": "2026_17_HOU_GB",
    "gameday": "2027-01-04",
    "gametime": "20:15",
-   "status": null,
+   "status": NaN,
    "name_key": "josh jacobs",
    "team_pass_att": 33.26,
    "team_carries": 27.34,
@@ -4531,7 +4487,7 @@
    "game_id": "2026_17_HOU_GB",
    "gameday": "2027-01-04",
    "gametime": "20:15",
-   "status": null,
+   "status": NaN,
    "name_key": "woody marks",
    "team_pass_att": 33.44,
    "team_carries": 26.22,
@@ -4619,7 +4575,7 @@
    "game_id": "2026_17_HOU_GB",
    "gameday": "2027-01-04",
    "gametime": "20:15",
-   "status": null,
+   "status": NaN,
    "name_key": "tank dell",
    "team_pass_att": 33.44,
    "team_carries": 26.22,
